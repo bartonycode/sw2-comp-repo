@@ -5,6 +5,24 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Calendar Versioning](https://calver.org/) of
 the following form: YYYY.0M.0D.
+## 2026.02.26
+
+### Added
+
+- Designed a proof of concept for the WebMaker component
+
+### Updated
+
+- Changed design to include 4 private methods and a main method, as long as some example inputs to create an example page.
+
+
+## 2026.02.07
+
+### Added
+
+- Designed a WebMaker component
+- Designed a Inventory component
+- Designed a CustomBoard component
 
 ## [Unreleased]
 
